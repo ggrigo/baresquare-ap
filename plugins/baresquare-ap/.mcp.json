@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ap-server": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/ap-server/index.js"],
+      "env": {
+        "AP_LEDGER_PATH": "${AP_LEDGER_PATH}"
+      }
+    }
+  }
+}

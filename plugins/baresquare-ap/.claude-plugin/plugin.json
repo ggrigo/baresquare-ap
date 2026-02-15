@@ -1,0 +1,12 @@
+{
+  "name": "baresquare-ap",
+  "version": "0.1.0",
+  "description": "Accounts Payable automation for Baresquare. Ingest expenses from Slack, classify, reconcile invoices with bank debits, and generate spending reports.",
+  "author": {
+    "name": "Georgios Grigoriadis",
+    "email": "ggrigo@gmail.com",
+    "url": "https://baresquare.com"
+  },
+  "license": "Proprietary",
+  "keywords": ["accounts-payable", "expenses", "invoices", "reconciliation", "baresquare"]
+}

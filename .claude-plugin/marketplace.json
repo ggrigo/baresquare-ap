@@ -1,0 +1,21 @@
+{
+  "name": "ggrigo-baresquare-ap",
+  "owner": {
+    "name": "ggrigo"
+  },
+  "metadata": {
+    "description": "Baresquare Accounts Payable automation: ingest expenses from Slack, classify, reconcile, report"
+  },
+  "plugins": [
+    {
+      "name": "baresquare-ap",
+      "source": "./plugins/baresquare-ap",
+      "description": "Accounts Payable automation for Baresquare. Ingest expenses from Slack, classify, reconcile invoices with bank debits, and generate spending reports.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Baresquare"
+      },
+      "keywords": ["accounts-payable", "expenses", "invoices", "reconciliation", "baresquare"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "baresquare-ap-server",
+  "version": "0.1.0",
+  "description": "MCP server for Baresquare AP: expense parsing, Excel ledger management, reconciliation",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "exceljs": "^4.4.0",
+    "pdf-parse": "^1.1.1",
+    "tesseract.js": "^5.1.0",
+    "sharp": "^0.33.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
